@@ -6,5 +6,7 @@
 	<array>
 		<string>remote-notification</string>
 	</array>
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>nestEgg2 uses notifications to send you daily reminders.</string>
 </dict>
 </plist>

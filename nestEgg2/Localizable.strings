@@ -1,0 +1,33 @@
+/* General */
+"OK" = "OK";
+"Cancel" = "Cancel";
+"Done" = "Done";
+"Delete" = "Delete";
+"Save" = "Save";
+"Add" = "Add";
+
+/* Errors */
+"store.error.productNotFound" = "Product not found in App Store.";
+"store.error.failedVerification" = "Purchase verification failed. Please try again.";
+"error.dataCorrupted" = "Some data appears corrupted. Please contact support.";
+"error.unauthorized" = "Your session has expired. Please sign in again.";
+
+/* Notifications */
+"notification.reminder.title" = "Daily Reminder";
+"notification.reminder.body" = "Don't forget to open nestEgg2 today.";
+
+/* Onboarding */
+"onboarding.title" = "Welcome to nestEgg2";
+"onboarding.cta" = "Get Started";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.appearance" = "Appearance";
+"settings.icloud" = "iCloud";
+"settings.icloud.sync" = "Sync with iCloud";
+"settings.icloud.restart" = "Changes take effect after restarting the app.";
+"settings.notifications" = "Notifications";
+"settings.notifications.daily" = "Daily Reminder";
+"settings.data.export" = "Export Data (CSV)";
+"settings.data.delete" = "Delete All Data";
+"settings.data.delete.confirm" = "This cannot be undone.";
